@@ -1,0 +1,6 @@
+../Core/Src/terminal.c:22:6:Terminal_Init	4	static
+../Core/Src/terminal.c:30:6:Terminal_SetPortState	16	static
+../Core/Src/terminal.c:42:6:Terminal_PortOpened	4	static
+../Core/Src/terminal.c:53:6:Terminal_RxBytes	24	static
+../Core/Src/terminal.c:79:6:Terminal_GetCommand	24	static
+../Core/Src/terminal.c:96:6:Terminal_Print	24	static

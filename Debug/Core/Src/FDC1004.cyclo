@@ -1,0 +1,13 @@
+../Core/Src/FDC1004.c:66:26:I2C_readData	1
+../Core/Src/FDC1004.c:71:26:I2C_writeData	1
+../Core/Src/FDC1004.c:76:26:FDCSetConfig	3
+../Core/Src/FDC1004.c:92:26:FDCSetMeasurementConfig	11
+../Core/Src/FDC1004.c:116:19:FDCConfigureSingleEnded	2
+../Core/Src/FDC1004.c:125:19:FDCInit	6
+../Core/Src/FDC1004.c:145:26:FDCWriteTrigger	3
+../Core/Src/FDC1004.c:164:19:FDCTriggerMeasurement	3
+../Core/Src/FDC1004.c:183:19:FDCStartRepeatMeasurement	2
+../Core/Src/FDC1004.c:197:19:FDCGetMeasurementStatus	4
+../Core/Src/FDC1004.c:216:26:FDCReadRawMeasurement	5
+../Core/Src/FDC1004.c:249:19:FDCGetCapacitance	4
+../Core/Src/FDC1004.c:278:16:FDCGetSaturation	3
